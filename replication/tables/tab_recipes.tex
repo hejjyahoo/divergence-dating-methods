@@ -1,0 +1,17 @@
+% Table 1: preprocessing recipes (curated; see Methods)
+\begin{table}[t]
+\centering\small
+\caption{The five preprocessing recipes applied to the same $266\times 296$ u2 matrix before tip-dating. Root age: mcmctree posterior mean (raw/TB/TC seed means). Group bands span the per-seed minima and maxima before seed averaging; Table~\ref{tab:groupages} reports seed-averaged point estimates, so band edges differ by up to 2~yr.}
+\label{tab:recipes}
+\begin{tabular}{l p{4.6cm} p{3.2cm} r r}
+\toprule
+Recipe & Operation & Targets fixed & Root (BP) & Group band (BP) \\
+\midrule
+raw & native per-column scale, no rescaling & --- (baseline) & 1953 & 284--977 \\
+n4 & per-column affine map to $[0,1]$ (equalizes column spread) & cross-column equalization & 1968 & 329--979 \\
+TA & $\arcsin\sqrt{u2}$, re-scaled to $[0,1]$ & boundedness / variance (failed: skew $0.83\to0.92$) & 1972 & 323--987 (pilot) \\
+TB & per-column normal scores (ranks $\to\Phi^{-1}$), re-scaled & marginal distributions (skew $\to0.14$); destroys metric spacing & 1966 & 308--937 \\
+TC & TB + greedy thinning of $|r|>0.7$ column pairs ($296\to164$) & inter-column correlation ($-45\%$ features) & 1927 & 298--924 \\
+\bottomrule
+\end{tabular}
+\end{table}

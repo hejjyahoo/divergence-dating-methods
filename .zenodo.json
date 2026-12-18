@@ -1,0 +1,48 @@
+{
+  "title": "Replication package for: Engines, Not Preprocessing — A Recipe × Engine Sensitivity Audit of Bayesian Tip-Dating of u2, a Reflex-Diversity Character System from Historical Rhyme Books",
+  "creators": [
+    {
+      "orcid": "0000-0001-7979-1738",
+      "name": "He, Junjie",
+      "affiliation": "School of International Studies, Shaanxi Normal University, Xi'an, China"
+    },
+    {
+      "orcid": "0000-0003-4843-3801",
+      "name": "Wang, Fang",
+      "affiliation": "School of International Studies, Shaanxi Normal University, Xi'an, China"
+    }
+  ],
+  "description": "<p>Scripts, posterior summaries, pipeline controls and the character matrix underlying the recipe × engine sensitivity audit of Bayesian tip-dating on the u2 reflex-diversity character system (266 tips: 264 modern Chinese dialect localities plus two historically dated rhyme books; 296 rhyme-class characters), analysed in mcmctree (PAML 4.10.7), BEAST2 2.6.7 and BEAST.X 10.6.0. Companion to the manuscript of the same title (submitted to <i>Cladistics</i>). See README.md for the per-script map and run order.</p>",
+  "keywords": [
+    "tip-dating",
+    "Bayesian phylogenetics",
+    "mcmctree",
+    "BEAST2",
+    "BEAST.X",
+    "Chinese dialectology",
+    "rhyme books",
+    "sensitivity audit"
+  ],
+  "language": "eng",
+  "license": {
+    "id": "cc-by-4.0"
+  },
+  "version": "0.1-draft",
+  "references": [
+    "He, J. and Wang, F. Engines, Not Preprocessing: A Recipe × Engine Sensitivity Audit of Bayesian Tip-Dating of u2, a Reflex-Diversity Character System from Historical Rhyme Books. Cladistics (under review)."
+  ],
+  "funding": [
+    {
+      "funder": {
+        "name": "China National Office for Philosophy and Social Sciences"
+      },
+      "grant": "17BYY164"
+    },
+    {
+      "funder": {
+        "name": "China National Office for Philosophy and Social Sciences"
+      },
+      "grant": "25AYY019"
+    }
+  ]
+}

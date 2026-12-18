@@ -1,0 +1,301 @@
+id	feature	base_class	modifier	script_family	family_desc	status
+1	001_果開一	果開一	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+2	002_果開三	果開三	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+3	003_果合一	果合一	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+4	004_果合三	果合三	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+5	005_假開二	假開二	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+6	006_假開三	假開三	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+7	007_假合二	假合二	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+8	008_遇合一	遇合一	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+9	009_遇合三	遇合三	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+10	010_蟹開一	蟹開一	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+11	011_蟹開二	蟹開二	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+12	012_蟹開三	蟹開三	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+13	013_蟹開四	蟹開四	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+14	014_蟹合一	蟹合一	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+15	015_蟹合二	蟹合二	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+16	016_蟹合三	蟹合三	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+17	017_蟹合四	蟹合四	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+18	018_止開三	止開三	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+19	019_止合三	止合三	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+20	020_效開一	效開一	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+21	021_效開二	效開二	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+22	022_效開三	效開三	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+23	023_效開四	效開四	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+24	024_流開一	流開一	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+25	025_流開三	流開三	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+26	026_流合三	流合三	(base)	compute_u2_xlsx_001-061	基础韵类（果假遇...）	EXCLUDED (too few dialect points)
+27	027_咸開一+舒聲	咸開一	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+28	028_咸開二+舒聲	咸開二	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+29	029_咸開三+舒聲	咸開三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+30	030_咸開四+舒聲	咸開四	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+31	031_咸合三+舒聲	咸合三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+32	032_深開三+舒聲	深開三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+33	033_山開一+舒聲	山開一	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+34	034_山開二+舒聲	山開二	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+35	035_山開三+舒聲	山開三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+36	036_山開四+舒聲	山開四	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+37	037_山合一+舒聲	山合一	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+38	038_山合二+舒聲	山合二	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+39	039_山合三+舒聲	山合三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+40	040_山合四+舒聲	山合四	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+41	041_臻開一+舒聲	臻開一	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+42	042_臻開三+舒聲	臻開三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+43	043_臻合一+舒聲	臻合一	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+44	044_臻合三+舒聲	臻合三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+45	045_宕開一+舒聲	宕開一	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+46	046_宕開三+舒聲	宕開三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+47	047_宕合一+舒聲	宕合一	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+48	048_宕合三+舒聲	宕合三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+49	049_江開二+舒聲	江開二	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+50	050_曾開一+舒聲	曾開一	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+51	051_曾開三+舒聲	曾開三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+52	052_曾合一+舒聲	曾合一	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+54	054_梗開二+舒聲	梗開二	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+55	055_梗開三+舒聲	梗開三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+56	056_梗開四+舒聲	梗開四	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+57	057_梗合二+舒聲	梗合二	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+58	058_梗合三+舒聲	梗合三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+59	059_梗合四+舒聲	梗合四	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+60	060_通合一+舒聲	通合一	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+61	061_通合三+舒聲	通合三	舒聲	compute_u2_xlsx_001-061	基础韵类（果假遇...）	used
+62	062_咸開一+促聲	咸開一	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+62	062_咸開一+促聲+tl+category	咸開一	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+62	062_咸開一+促聲+tl+vowel+tl+category	咸開一	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+63	063_咸開二+促聲	咸開二	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+63	063_咸開二+促聲+tl+category	咸開二	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+63	063_咸開二+促聲+tl+vowel+tl+category	咸開二	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+64	064_咸開三+促聲	咸開三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+64	064_咸開三+促聲+tl+category	咸開三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+64	064_咸開三+促聲+tl+vowel+tl+category	咸開三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+65	065_咸開四+促聲	咸開四	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+65	065_咸開四+促聲+tl+category	咸開四	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+65	065_咸開四+促聲+tl+vowel+tl+category	咸開四	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+66	066_咸合三+促聲	咸合三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+66	066_咸合三+促聲+tl+category	咸合三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+66	066_咸合三+促聲+tl+vowel+tl+category	咸合三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+67	067_深開三+促聲	深開三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+67	067_深開三+促聲+tl+category	深開三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+67	067_深開三+促聲+tl+vowel+tl+category	深開三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+68	068_山開一+促聲	山開一	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+68	068_山開一+促聲+tl+category	山開一	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+68	068_山開一+促聲+tl+vowel+tl+category	山開一	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+69	069_山開二+促聲	山開二	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+69	069_山開二+促聲+tl+category	山開二	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+69	069_山開二+促聲+tl+vowel+tl+category	山開二	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+70	070_山開三+促聲	山開三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+70	070_山開三+促聲+tl+category	山開三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+70	070_山開三+促聲+tl+vowel+tl+category	山開三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+71	071_山開四+促聲	山開四	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+71	071_山開四+促聲+tl+category	山開四	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+71	071_山開四+促聲+tl+vowel+tl+category	山開四	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+72	072_山合一+促聲	山合一	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+72	072_山合一+促聲+tl+category	山合一	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+72	072_山合一+促聲+tl+vowel+tl+category	山合一	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+73	073_山合二+促聲	山合二	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+73	073_山合二+促聲+tl+category	山合二	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+73	073_山合二+促聲+tl+vowel+tl+category	山合二	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+74	074_山合三+促聲	山合三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+74	074_山合三+促聲+tl+category	山合三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+74	074_山合三+促聲+tl+vowel+tl+category	山合三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+75	075_山合四+促聲	山合四	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+75	075_山合四+促聲+tl+category	山合四	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+75	075_山合四+促聲+tl+vowel+tl+category	山合四	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+76	076_臻開一+促聲	臻開一	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	EXCLUDED (too few dialect points)
+76	076_臻開一+促聲+tl+category	臻開一	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	EXCLUDED (too few dialect points)
+76	076_臻開一+促聲+tl+vowel+tl+category	臻開一	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	EXCLUDED (too few dialect points)
+77	077_臻開三+促聲	臻開三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+77	077_臻開三+促聲+tl+category	臻開三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+77	077_臻開三+促聲+tl+vowel+tl+category	臻開三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+78	078_臻合一+促聲	臻合一	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+78	078_臻合一+促聲+tl+category	臻合一	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+78	078_臻合一+促聲+tl+vowel+tl+category	臻合一	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+79	079_臻合三+促聲	臻合三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+79	079_臻合三+促聲+tl+category	臻合三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+79	079_臻合三+促聲+tl+vowel+tl+category	臻合三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+80	080_宕開一+促聲	宕開一	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+80	080_宕開一+促聲+tl+category	宕開一	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+80	080_宕開一+促聲+tl+vowel+tl+category	宕開一	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+81	081_宕開三+促聲	宕開三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+81	081_宕開三+促聲+tl+category	宕開三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+81	081_宕開三+促聲+tl+vowel+tl+category	宕開三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+82	082_宕合一+促聲	宕合一	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+82	082_宕合一+促聲+tl+category	宕合一	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+82	082_宕合一+促聲+tl+vowel+tl+category	宕合一	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+83	083_宕合三+促聲	宕合三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+83	083_宕合三+促聲+tl+category	宕合三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+83	083_宕合三+促聲+tl+vowel+tl+category	宕合三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+84	084_江開二+促聲	江開二	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+84	084_江開二+促聲+tl+category	江開二	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+84	084_江開二+促聲+tl+vowel+tl+category	江開二	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+85	085_曾開一+促聲	曾開一	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+85	085_曾開一+促聲+tl+category	曾開一	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+85	085_曾開一+促聲+tl+vowel+tl+category	曾開一	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+86	086_曾開三+促聲	曾開三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+86	086_曾開三+促聲+tl+category	曾開三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+86	086_曾開三+促聲+tl+vowel+tl+category	曾開三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+87	087_曾合一+促聲	曾合一	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+87	087_曾合一+促聲+tl+category	曾合一	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+87	087_曾合一+促聲+tl+vowel+tl+category	曾合一	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+88	088_曾合三+促聲	曾合三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+88	088_曾合三+促聲+tl+category	曾合三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+88	088_曾合三+促聲+tl+vowel+tl+category	曾合三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+89	089_梗開二+促聲	梗開二	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+89	089_梗開二+促聲+tl+category	梗開二	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+89	089_梗開二+促聲+tl+vowel+tl+category	梗開二	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+90	090_梗開三+促聲	梗開三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+90	090_梗開三+促聲+tl+category	梗開三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+90	090_梗開三+促聲+tl+vowel+tl+category	梗開三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+91	091_梗開四+促聲	梗開四	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+91	091_梗開四+促聲+tl+category	梗開四	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+91	091_梗開四+促聲+tl+vowel+tl+category	梗開四	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+92	092_梗合二+促聲	梗合二	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+92	092_梗合二+促聲+tl+category	梗合二	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+92	092_梗合二+促聲+tl+vowel+tl+category	梗合二	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+93	093_梗合三+促聲	梗合三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+93	093_梗合三+促聲+tl+category	梗合三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+93	093_梗合三+促聲+tl+vowel+tl+category	梗合三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+95	095_通合一+促聲	通合一	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+95	095_通合一+促聲+tl+category	通合一	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+95	095_通合一+促聲+tl+vowel+tl+category	通合一	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+96	096_通合三+促聲	通合三	促聲	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+96	096_通合三+促聲+tl+category	通合三	促聲+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+96	096_通合三+促聲+tl+vowel+tl+category	通合三	促聲+tl+vowel+tl+category	compute_u2_xlsx_062-096	基础韵类 ×（韵母/调类）修饰	used
+97	097_促聲+tl+category	促聲	tl+category	compute_u2_xlsx_097_促声	促声（入声韵尾）× 调类	used
+101	101_果+tl+vowel	果	tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+102	102_假+tl+vowel	假	tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+103	103_遇+tl+vowel	遇	tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+104	104_蟹+tl+vowel	蟹	tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+105	105_止+tl+vowel	止	tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+106	106_效+tl+vowel	效	tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+107	107_流+tl+vowel	流	tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+108	108_咸+舒聲+tl+vowel	咸	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+109	109_咸+促聲+tl+vowel	咸	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+110	110_深+舒聲+tl+vowel	深	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+111	111_深+促聲+tl+vowel	深	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+112	112_山+舒聲+tl+vowel	山	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+113	113_山+促聲+tl+vowel	山	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+114	114_臻+舒聲+tl+vowel	臻	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+115	115_臻+促聲+tl+vowel	臻	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+116	116_宕+舒聲+tl+vowel	宕	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+117	117_宕+促聲+tl+vowel	宕	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+118	118_江+舒聲+tl+vowel	江	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+119	119_江+促聲+tl+vowel	江	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+120	120_曾+舒聲+tl+vowel	曾	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+121	121_曾+促聲+tl+vowel	曾	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+122	122_梗+舒聲+tl+vowel	梗	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+123	123_梗+促聲+tl+vowel	梗	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+124	124_通+舒聲+tl+vowel	通	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+125	125_通+促聲+tl+vowel	通	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+151	151_果假+tl+vowel	果假	tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+152	152_咸山+舒聲+tl+vowel	咸山	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+153	153_咸山+促聲+tl+vowel	咸山	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+154	154_深臻+舒聲+tl+vowel	深臻	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+155	155_深臻+促聲+tl+vowel	深臻	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+156	156_宕江+舒聲+tl+vowel	宕江	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+157	157_宕江+促聲+tl+vowel	宕江	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+158	158_曾梗通+舒聲+tl+vowel	曾梗通	舒聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+159	159_曾梗通+促聲+tl+vowel	曾梗通	促聲+tl+vowel	compute_u2_xlsx_101-159_摄+摄组合	摄 / 摄两两组合	used
+161	161_全清+tl+consonant	全清	tl+consonant	compute_u2_xlsx_161-164_摄组合2（清浊）	摄组合 × 清浊	used
+162	162_次清+tl+consonant	次清	tl+consonant	compute_u2_xlsx_161-164_摄组合2（清浊）	摄组合 × 清浊	used
+163	163_全濁+tl+consonant	全濁	tl+consonant	compute_u2_xlsx_161-164_摄组合2（清浊）	摄组合 × 清浊	used
+164	164_次濁+tl+consonant	次濁	tl+consonant	compute_u2_xlsx_161-164_摄组合2（清浊）	摄组合 × 清浊	used
+171	171_幫組非組+tl+consonant	幫組非組	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+172	172_端組知組莊組章組+tl+consonant	端組知組莊組章組	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+173	173_精組見組影組曉組+tl+consonant	精組見組影組曉組	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+181	181_幫滂並+tl+consonant	幫滂並	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+182	182_非敷奉+tl+consonant	非敷奉	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+183	183_明微+tl+consonant	明微	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+184	184_端透定知徹澄+tl+consonant	端透定知徹澄	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+185	185_知徹澄莊章初崇昌船+tl+consonant	知徹澄莊章初崇昌船	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+186	186_精清從見溪群+tl+consonant	精清從見溪群	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+187	187_莊章初崇昌船+tl+consonant	莊章初崇昌船	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+188	188_泥娘疑云以來日影+tl+consonant	泥娘疑云以來日影	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+189	189_心邪溪曉匣生書禪+tl+consonant	心邪溪曉匣生書禪	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+190	190_精清從知徹澄莊章初崇昌船+tl+consonant	精清從知徹澄莊章初崇昌船	tl+consonant	compute_u2_xlsx_171-190_声纽组合	声纽两两组合	used
+191	191_蟹咸山宕江+舒聲+tl+vowel	蟹咸山宕江	舒聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+192	192_止深臻曾梗通+舒聲+tl+vowel	止深臻曾梗通	舒聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+193	193_蟹咸+舒聲+tl+vowel	蟹咸	舒聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+194	194_蟹山+舒聲+tl+vowel	蟹山	舒聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+195	195_蟹宕+舒聲+tl+vowel	蟹宕	舒聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+196	196_蟹江+舒聲+tl+vowel	蟹江	舒聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+197	197_止深+舒聲+tl+vowel	止深	舒聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+198	198_止臻+舒聲+tl+vowel	止臻	舒聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+199	199_止曾+舒聲+tl+vowel	止曾	舒聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+200	200_止梗+舒聲+tl+vowel	止梗	舒聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+201	201_止通+舒聲+tl+vowel	止通	舒聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+202	202_果咸+促聲+tl+vowel	果咸	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+203	203_果山+促聲+tl+vowel	果山	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+204	204_果宕+促聲+tl+vowel	果宕	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+205	205_果江+促聲+tl+vowel	果江	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+206	206_果通+促聲+tl+vowel	果通	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+207	207_果咸山+促聲+tl+vowel	果咸山	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+208	208_果咸山宕+促聲+tl+vowel	果咸山宕	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+209	209_果咸山宕江+促聲+tl+vowel	果咸山宕江	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+210	210_假咸+促聲+tl+vowel	假咸	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+211	211_假山+促聲+tl+vowel	假山	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+212	212_假宕+促聲+tl+vowel	假宕	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+213	213_假江+促聲+tl+vowel	假江	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+214	214_假通+促聲+tl+vowel	假通	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+215	215_假咸山+促聲+tl+vowel	假咸山	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+216	216_假咸山宕+促聲+tl+vowel	假咸山宕	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+217	217_假咸山宕江+促聲+tl+vowel	假咸山宕江	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+218	218_蟹梗+促聲+tl+vowel	蟹梗	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+219	219_效宕江+促聲+tl+vowel	效宕江	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+220	220_流通+促聲+tl+vowel	流通	促聲+tl+vowel	compute_u2_xlsx_191-220_摄组合	摄组合	used
+401	401_幫+tl+consonant	幫	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+402	402_滂+tl+consonant	滂	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+403	403_並+tl+consonant	並	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+404	404_明+tl+consonant	明	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+405	405_非+tl+consonant	非	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+406	406_敷+tl+consonant	敷	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+407	407_奉+tl+consonant	奉	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+408	408_微+tl+consonant	微	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+409	409_端+tl+consonant	端	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+410	410_透+tl+consonant	透	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+411	411_定+tl+consonant	定	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+412	412_泥+tl+consonant	泥	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+413	413_知+tl+consonant	知	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+414	414_徹+tl+consonant	徹	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+415	415_澄+tl+consonant	澄	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+417	417_精+tl+consonant	精	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+418	418_清+tl+consonant	清	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+419	419_從+tl+consonant	從	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+420	420_心+tl+consonant	心	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+421	421_邪+tl+consonant	邪	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+422	422_莊+tl+consonant	莊	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+423	423_初+tl+consonant	初	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+424	424_崇+tl+consonant	崇	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+425	425_生+tl+consonant	生	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+426	426_禪+tl+consonant	禪	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+427	427_章+tl+consonant	章	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+428	428_昌+tl+consonant	昌	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+429	429_船+tl+consonant	船	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+430	430_書+tl+consonant	書	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+431	431_見+tl+consonant	見	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+432	432_溪+tl+consonant	溪	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+433	433_群+tl+consonant	群	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+434	434_疑+tl+consonant	疑	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+435	435_影+tl+consonant	影	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+436	436_曉+tl+consonant	曉	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+437	437_匣+tl+consonant	匣	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+438	438_云+tl+consonant	云	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+439	439_以+tl+consonant	以	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+440	440_來+tl+consonant	來	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+441	441_日+tl+consonant	日	tl+consonant	compute_u2_xlsx_401-441_声纽	声纽（41 纽）	used
+451	451_幫組+tl+consonant	幫組	tl+consonant	compute_u2_xlsx_451-462_声组	声组（合并声纽）	used
+452	452_非組+tl+consonant	非組	tl+consonant	compute_u2_xlsx_451-462_声组	声组（合并声纽）	used
+453	453_端組+tl+consonant	端組	tl+consonant	compute_u2_xlsx_451-462_声组	声组（合并声纽）	used
+454	454_泥組+tl+consonant	泥組	tl+consonant	compute_u2_xlsx_451-462_声组	声组（合并声纽）	used
+455	455_知組+tl+consonant	知組	tl+consonant	compute_u2_xlsx_451-462_声组	声组（合并声纽）	used
+456	456_精組+tl+consonant	精組	tl+consonant	compute_u2_xlsx_451-462_声组	声组（合并声纽）	used
+457	457_莊組+tl+consonant	莊組	tl+consonant	compute_u2_xlsx_451-462_声组	声组（合并声纽）	used
+458	458_章組+tl+consonant	章組	tl+consonant	compute_u2_xlsx_451-462_声组	声组（合并声纽）	used
+459	459_見組+tl+consonant	見組	tl+consonant	compute_u2_xlsx_451-462_声组	声组（合并声纽）	used
+460	460_影組+tl+consonant	影組	tl+consonant	compute_u2_xlsx_451-462_声组	声组（合并声纽）	used
+461	461_曉組+tl+consonant	曉組	tl+consonant	compute_u2_xlsx_451-462_声组	声组（合并声纽）	used
+462	462_日組+tl+consonant	日組	tl+consonant	compute_u2_xlsx_451-462_声组	声组（合并声纽）	used
+471	471_平+tl+category	平	tl+category	compute_u2_xlsx_471-474_声调	四声（平上去入）× 调类	used
+472	472_上+tl+category	上	tl+category	compute_u2_xlsx_471-474_声调	四声（平上去入）× 调类	used
+473	473_去+tl+category	去	tl+category	compute_u2_xlsx_471-474_声调	四声（平上去入）× 调类	used
+474	474_入+tl+category	入	tl+category	compute_u2_xlsx_471-474_声调	四声（平上去入）× 调类	used

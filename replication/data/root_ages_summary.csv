@@ -1,0 +1,10 @@
+label,engine,mean,lo,hi
+"mcmctree, raw",mcmctree,1953,1436,2480
+"mcmctree, n4",mcmctree,1968,1445,2480
+"mcmctree, TA (pilot)",mcmctree,1972,,
+"mcmctree, TB",mcmctree,1966,1448,2481
+"mcmctree, TC",mcmctree,1927,1433,2476
+"BEAST2, binary n4",BEAST2,2562,1443,7884
+"BEAST2, 9-level disc9",BEAST2,3059,1434,8013
+"BEAST.X, PCA-20 n4 (rp2)",BEAST.X,2648,2426,2893
+"BEAST.X, PCA-20 TB",BEAST.X,2558,2337,2801

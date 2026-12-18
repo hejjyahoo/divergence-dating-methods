@@ -1,0 +1,28 @@
+# Store LF in the repository; normalize on add
+* text=auto
+
+# Scripts, data and text artifacts stay LF on every platform so that
+# re-runs produce byte-identical outputs on Windows, Linux and macOS
+*.R text eol=lf
+*.py text eol=lf
+*.tsv text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.xml text eol=lf
+*.tre text eol=lf
+*.nwk text eol=lf
+*.nhx text eol=lf
+*.tnt text eol=lf
+*.cmd text eol=lf
+*.json text eol=lf
+*.cff text eol=lf
+*.yml text eol=lf
+
+# Never touch binary files
+*.pdf binary
+*.png binary
+*.jpg binary
+*.xlsx binary
+*.rda binary
+*.zip binary

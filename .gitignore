@@ -1,0 +1,13 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor scratch files
+*.swp
+*~
+*.bak
+
+# Python caches (created if the scripts are run in place)
+__pycache__/
+*.pyc

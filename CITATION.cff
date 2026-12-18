@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite the associated paper (preferred-citation below)."
+title: "Replication package for: Engines, Not Preprocessing — A Recipe × Engine Sensitivity Audit of Bayesian Tip-Dating of u2, a Reflex-Diversity Character System from Historical Rhyme Books"
+abstract: >-
+  Scripts, posterior summaries, pipeline controls and the character matrix
+  underlying the recipe × engine sensitivity audit of Bayesian tip-dating on
+  the u2 reflex-diversity character system (266 tips: 264 modern Chinese
+  dialect localities plus two historically dated rhyme books; 296 rhyme-class
+  characters), analysed in mcmctree (PAML), BEAST2 and BEAST.X.
+authors:
+  - family-names: He
+    given-names: Junjie
+    orcid: https://orcid.org/0000-0001-7979-1738
+    email: junjiehe@snnu.edu.cn
+    affiliation: School of International Studies, Shaanxi Normal University, Xi'an, China
+  - family-names: Wang
+    given-names: Fang
+    orcid: https://orcid.org/0000-0003-4843-3801
+    affiliation: School of International Studies, Shaanxi Normal University, Xi'an, China
+repository-code: "https://github.com/hejjyahoo/divergence-dating-methods"
+url: "https://github.com/hejjyahoo/divergence-dating-methods"
+keywords:
+  - tip-dating
+  - Bayesian phylogenetics
+  - mcmctree
+  - BEAST2
+  - BEAST.X
+  - Chinese dialectology
+  - rhyme books
+  - sensitivity audit
+license: CC-BY-4.0
+preferred-citation:
+  type: paper
+  status: under-review
+  title: "Engines, Not Preprocessing: A Recipe × Engine Sensitivity Audit of Bayesian Tip-Dating of u2, a Reflex-Diversity Character System from Historical Rhyme Books"
+  authors:
+    - family-names: He
+      given-names: Junjie
+      orcid: https://orcid.org/0000-0001-7979-1738
+    - family-names: Wang
+      given-names: Fang
+      orcid: https://orcid.org/0000-0003-4843-3801
+  journal: Cladistics
